@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Sub-groups for YNAB",
+  "version": "1.2.1",
+  "author": "600 Wings",
+  "description": "By 600 Wings. Adds sub-groups and spending goals to YNAB category groups. Display only: never changes your plan.",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://app.ynab.com/*"],
+      "js": ["starter-layout.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

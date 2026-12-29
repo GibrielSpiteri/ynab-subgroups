@@ -1,0 +1,40 @@
+.ysg-parent { display: flex !important; flex-direction: column !important; }
+.ysg-parent > * { flex-shrink: 0; }
+.ysg-hidden { display: none !important; }
+.ysg-child .budget-table-cell-name { padding-left: 18px !important; box-sizing: border-box; }
+.ysg-header { position: relative; width: 100%; height: 30px; box-sizing: border-box;
+  border-bottom: 1px solid rgba(128,128,128,.25); background: rgba(128,128,128,.10);
+  color: inherit; font-size: 13px; cursor: pointer; user-select: none; }
+.ysg-header:hover { background: rgba(128,128,128,.18); }
+.ysg-toggle { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0;
+  border: 0; background: none; cursor: pointer; }
+.ysg-header button:focus-visible { outline: 2px solid #c2410c; outline-offset: -2px; }
+.ysg-name { position: absolute; top: 0; height: 29px; display: flex; align-items: center; gap: 5px; }
+.ysg-arrow { flex: none; width: 10px; pointer-events: none; }
+.ysg-title { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ysg-edit { flex: none; display: inline-flex; padding: 5px; margin: 0; border: 0; border-radius: 4px;
+  background: none; color: inherit; opacity: .4; cursor: pointer; }
+.ysg-edit:hover, .ysg-edit:focus-visible { opacity: 1; background: rgba(128,128,128,.25); }
+.ysg-editing .ysg-title, .ysg-editing .ysg-edit { display: none; }
+.ysg-input { flex: 1; min-width: 0; max-width: 280px; height: 24px; box-sizing: border-box; padding: 0 6px;
+  border: 1px solid #c2410c; border-radius: 4px; background: #fff; color: #1d1f27; font: inherit; font-weight: 600; user-select: text; }
+.ysg-num { position: absolute; top: 0; line-height: 29px; white-space: nowrap; text-align: right;
+  font-variant-numeric: tabular-nums; pointer-events: none; }
+.ysg-num[hidden] { display: none; }
+.ysg-num.ysg-neg { color: #d33c2f; font-weight: 600; }
+.ysg-open { display: inline-flex; align-items: center; gap: 6px; margin: 0 8px; padding: 6px 10px; border: 0; border-radius: 6px; cursor: pointer;
+  background: rgba(128,128,128,.15); color: inherit; font: inherit; font-size: 13px; }
+.ysg-open.ysg-floating { position: fixed; right: 16px; bottom: 16px; z-index: 9998; background: #8e1b30; color: #fff; }
+.ysg-dragging { opacity: .45; }
+.ysg-grabbing, .ysg-grabbing * { cursor: grabbing !important; user-select: none !important; }
+.ysg-line { position: fixed; height: 4px; border-radius: 2px; background: #8e1b30; z-index: 9997; pointer-events: none; }
+.ysg-ghost { position: fixed; left: 0; top: 0; z-index: 9998; padding: 6px 10px; border-radius: 6px; pointer-events: none;
+  background: #8e1b30; color: #fff; font: 600 13px system-ui, sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,.3); white-space: nowrap; }
+[data-ysg-total] { font-size: 0 !important; }
+[data-ysg-total]::after { content: attr(data-ysg-total); font-size: var(--ysg-size, 14px); }
+.ysg-goalrow { position: relative; }
+.ysg-goal { position: absolute; top: 50%; transform: translateY(-50%); padding: 3px 8px; margin: 0; border: 0; border-radius: 10px;
+  background: #d5efdc; color: #14532d; font: 600 11px/1.3 system-ui, sans-serif; cursor: pointer;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ysg-goal.ysg-off { background: #ffe0b8; color: #7a3300; }
+.ysg-goal:focus-visible { outline: 2px solid #c2410c; }
