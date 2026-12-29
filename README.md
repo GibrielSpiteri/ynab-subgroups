@@ -47,3 +47,7 @@ node test/test.js
 ```
 
 Not affiliated with or endorsed by YNAB or Ramit Sethi.
+
+## License
+
+[MIT](LICENSE)
